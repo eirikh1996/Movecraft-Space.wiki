@@ -13,3 +13,20 @@
 4. list
   * Lists all planets
   * Permission: `movecraftspace.command.planet.list`
+5. tp <name>
+  * Teleports the player to a position above the planet in its space world
+  * Permission: `movecraftspace.command.planet.tp`
+
+# /star
+1. create <name>
+  * creates a new star
+  * Permission: `movecraftspace.command.star.create`
+2. remove <name>
+  * removes a star
+  * Permission: `movecraftspace.command.star.create`
+3. list
+  * lists all stars
+  * Permission: `movecraftspace.command.star.create`
+4. tp <name>
+  * Teleports the player to a position above the star in its space world
+  * Permission: `movecraftspace.command.star.tp`
