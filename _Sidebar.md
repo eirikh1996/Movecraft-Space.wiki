@@ -10,3 +10,5 @@
 - [[config.yml]]
 
 # API documentation
+
+- [[Expansion tutorial]]
