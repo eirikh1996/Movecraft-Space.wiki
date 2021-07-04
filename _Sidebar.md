@@ -9,6 +9,8 @@
 - [[Expansions]]
 - [[config.yml]]
 
+# Expansions
+
 # API documentation
 
 - [[Expansion tutorial]]
