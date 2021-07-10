@@ -8,8 +8,20 @@
 - [[Commands]]
 - [[Expansions]]
 - [[config.yml]]
+- [[Selections]]
 
 # Expansions
+- [[DynmapExpansion]]
+- [[FactionsExpansion]]
+- [[FactionsBlueExpansion]]
+- [[FactionsUUIDExpansion]]
+- [[GriefPreventionExpansion]]
+- [[HyperspaceExpansion]]
+- [[LandsExpansion]]
+- [[RedProtectExpansion]]
+- [[TownyExpansion]]
+- [[WorldBorderExpansion]]
+- [[WorldGuardExpansion]]
 
 # API documentation
 
