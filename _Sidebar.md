@@ -26,3 +26,4 @@
 # API documentation
 
 - [[Expansion tutorial]]
+- [[Selection API]]
