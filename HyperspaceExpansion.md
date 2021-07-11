@@ -15,3 +15,6 @@ In order to jump through hyperspace, you need hypermatter (default: emerald) in 
 
 ## Hyperdrives (Upcoming HyperspaceExpansion v1.3)
 Hyperdrives are structures that are added to space crafts in order to be able to travel through hyperspace.
+
+### Creating and saving a hyperdrive structre (admins only)
+Hyperdrives must consist of a minimum of 1 inventory block (such as a hopper, chest, dropper, etc) and one sign. After making a struture for a hyperdrive, select the structure using the [[Selection API|selection wand]] (default: stone hoe). Then save the structure using /hyperdrive save 
