@@ -34,9 +34,10 @@ Extra mass shadow range:
 Currently, beacons are the only way to enter hyperspace. Beacons are large satelite-like structures that a space craft flies up to a beacon and makes contact with it. These structures are usually found next to planetary systems
 
 ## Hyperspace sign (Upcoming HyperspaceExpansion v1.3)
+Place down a sign containing [hyperspace] on first line. Clicking it will make the craft travel in the direction of the sign up to the range of the hyperdrives on the craft within the space world
 
 ## /jump command (Upcoming HyperspaceExpansion v1.3)
-
+This command allow the craft to travel towards a two dimentional coordinate within a space world. Syntax is `/jump <targetX> <targetZ>`. If target coordinates are out of reach for the hyperdrives total range, a new target coordinate pair within the range will be assigned
 # Requirements
 
 ## Hypermatter
@@ -46,7 +47,18 @@ In order to jump through hyperspace, you need hypermatter (default: emerald) in 
 Hyperdrives are structures that are added to space crafts in order to be able to travel through hyperspace.
 
 ### Creating and saving a hyperdrive structre (admins only)
-Hyperdrives must consist of a minimum of 1 inventory block (such as a hopper, chest, dropper, etc) and one sign. After making a struture for a hyperdrive, select the structure using the [[Selection API|selection wand]] (default: stone hoe). Then save the structure using /hyperdrive save 
+Hyperdrives must consist of a minimum of 1 inventory block (such as a hopper, chest, dropper, etc) and one sign. After making a struture for a hyperdrive, select the structure using the [[Selection API|selection wand]] (default: stone hoe). Then save the structure using `/hyperdrive save <range> <warmupTime> [craft types allowed]`
 
 ### Hyperdrive examples:
 ![](https://i.imgur.com/JAulNui.png)
+
+### Mass shadows:
+In order to enter hyperspace, crafts must stay clear of mass shadows that are created by planets, stars and gravity wells mounted on space crafts. Mass shadows will also pull a craft out of hyperspace if caught in one
+
+# Gravity wells
+
+Gravity wells are structures on crafts that project an artificial gravity field to pull crafts out of hyperspace and prevent crafts from entering it
+
+### Creating and saving a gravity well structre (admins only)
+Gravity wells must consist of one sign in addition to other blocks making up the structure. After making a struture for a gravity well, select the structure using the [[Selection API|selection wand]] (default: stone hoe). Then save the structure using `/gravitywell save <name> <range> [craft types allowed]` 
+
