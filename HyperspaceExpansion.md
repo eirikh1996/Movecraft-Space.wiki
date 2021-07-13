@@ -49,6 +49,12 @@ Hyperdrives are structures that are added to space crafts in order to be able to
 ### Creating and saving a hyperdrive structre (admins only)
 Hyperdrives must consist of a minimum of 1 inventory block (such as a hopper, chest, dropper, etc) and one sign. After making a struture for a hyperdrive, select the structure using the [[Selection API|selection wand]] (default: stone hoe). Then save the structure using `/hyperdrive save <range> <warmupTime> [craft types allowed]`
 
+### Permissions
+Activating a hyperdrive requires the permission `movecraftspace.hyperdrive.<hyperdrive name>.create`
+
+### Builing a hyperdrive structure
+Players can build a hyperdrive structure according to the structure saved by the admins, then place a sign at the structure with `[hyperdrive]` on the first line. 
+
 ### Hyperdrive examples:
 ![](https://i.imgur.com/JAulNui.png)
 
