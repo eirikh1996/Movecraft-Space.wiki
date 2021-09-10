@@ -68,3 +68,10 @@ Gravity wells are structures on crafts that project an artificial gravity field 
 ### Creating and saving a gravity well structre (admins only)
 Gravity wells must consist of one sign in addition to other blocks making up the structure. After making a struture for a gravity well, select the structure using the [[Selection API|selection wand]] (default: stone hoe). Then save the structure using `/gravitywell save <name> <range> [craft types allowed]` 
 
+# Permissions
+
+| Permission | Description |
+| --- | --- |
+| movecraftspace.hyperspace.sign | Grants permission to use Hyperspace sign |
+|
+
