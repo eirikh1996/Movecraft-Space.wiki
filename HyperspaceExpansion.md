@@ -1,4 +1,4 @@
-The Hyperspace expansion is an expansion that allows space crafts to travel at faster than light speeds betweel two locations in a space world, or between two space worlds
+The Hyperspace expansion is an expansion that allows space crafts to travel at faster than light speeds betweel two locations in a space world, or between two space worlds. The Hyperspace and multiblock system is based on and inspired by a hyperspace travel system used in a similar plugin designed by MicleBrick used on his now defunct StarLegacy server and its successor, Horizon's End.
 
 # config.yml
 ```yaml
@@ -57,6 +57,7 @@ Players can build a hyperdrive structure according to the structure saved by the
 
 ### Hyperdrive examples:
 ![](https://i.imgur.com/JAulNui.png)
+These are example hyperdrives 
 
 ### Mass shadows:
 In order to enter hyperspace, crafts must stay clear of mass shadows that are created by planets, stars and gravity wells mounted on space crafts. Mass shadows will also pull a craft out of hyperspace if caught in one
